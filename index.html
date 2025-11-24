@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prim's Algorithm Visualization</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Roboto+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>PRIM'S <span class="highlight">ALGORITHM</span></h1>
+            <div class="controls">
+                <button id="btn-generate" class="btn">GENERATE GRAPH</button>
+                <button id="btn-start" class="btn primary">START PRIM'S</button>
+                <div class="slider-container">
+                    <label for="speed-slider">SPEED</label>
+                    <input type="range" id="speed-slider" min="10" max="1000" value="500">
+                </div>
+            </div>
+        </header>
+        
+        <main>
+            <canvas id="graph-canvas"></canvas>
+            <div class="info-panel">
+                <div class="stat-box">
+                    <span class="label">STATUS</span>
+                    <span id="status-text" class="value">IDLE</span>
+                </div>
+                <div class="stat-box">
+                    <span class="label">NODES VISITED</span>
+                    <span id="visited-count" class="value">0 / 0</span>
+                </div>
+                <div class="stat-box">
+                    <span class="label">MST COST</span>
+                    <span id="mst-cost" class="value">0</span>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
